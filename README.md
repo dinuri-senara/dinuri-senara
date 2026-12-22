@@ -1,3 +1,31 @@
+
+<h1 align="center">
+  Hi, I'm Dinuri Senara de Zoysa 👋
+</h1>
+
+<h3 align="center">
+  Software Engineering Undergraduate
+</h3>
+
+<p align="center">
+  <em>Dream • Code • Build • Grow</em>
+</p>
+
+<p align="center">
+  Passionate about software development,
+  problem-solving and learning new technologies.
+</p>
+
+<p align="center">
+  <a href="https://github.com/dinuri-senara">
+    GitHub
+  </a>
+  •
+  <a href="https://www.linkedin.com/in/dinuri-senara-de-zoysa/">
+    LinkedIn
+  </a>
+</p>
+
 # 👋 Hello, I'm Dinuri Senara de Zoysa
 
 ### 💻 Software Engineering Undergraduate
