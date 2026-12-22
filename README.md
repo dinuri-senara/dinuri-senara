@@ -24,9 +24,15 @@ I'm a Software Engineering undergraduate passionate about software development, 
 
 ### 📌 Featured Projects
 
-- **StudyPulse** – AI-powered study productivity application.
-- **Vehicle System** – C# project demonstrating the Abstract Factory Design Pattern.
-- **Computer Networks Routing Assignment** – Computer networking project.
+📚 [StudyPulse](https://github.com/dinuri-senara/studypulse)
+AI-powered study productivity application.
+
+🚗 [Vehicle System](https://github.com/dinuri-senara/Vehicle-System)
+C# project demonstrating the Abstract Factory Design Pattern.
+
+🌐 [Computer Networks Routing Assignment](https://github.com/dinuri-senara/CNRoutingAssignment)
+Computer networking and routing assignment project.
+
 
 ### 🎯 My Goals
 
@@ -35,9 +41,26 @@ I'm a Software Engineering undergraduate passionate about software development, 
 - Contribute to open-source projects.
 - Continuously grow as a Software Engineer.
 
+---
+
+### 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dinuri-senara&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinuri-senara&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+### 🔥 GitHub Contribution Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=dinuri-senara&theme=tokyonight&hide_border=true" />
+</p>
+
 ### 📫 Connect With Me
 
 - GitHub: [@dinuri-senara](https://github.com/dinuri-senara)
+- LinkedIn: [Dinuri Senara de Zoysa](https://www.linkedin.com/in/dinuri-senara-de-zoysa/)
+
 
 ---
 
