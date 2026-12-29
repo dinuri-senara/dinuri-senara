@@ -80,15 +80,6 @@ and continuously improving my technical skills.
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
-
-### 🛠️ Technologies & Tools
-
-- **Programming:** Java, C#, JavaScript
-- **Frontend:** HTML, CSS, React
-- **Backend:** Spring Boot, REST APIs
-- **Database:** MySQL
-- **Tools:** Git, GitHub, VS Code
-
 ### 📌 Featured Projects
 
 ---
@@ -136,15 +127,6 @@ A project focused on computer networking and routing concepts.
     src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinuri-senara&layout=compact&theme=tokyonight&hide_border=true"
     height="170"
   />
-</p>
-
-## 🔥 Contribution Streak
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=dinuri-senara&theme=tokyonight&hide_border=true"
-  />
-</p>
 
 ### 🔥 GitHub Contribution Streak
 
