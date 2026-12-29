@@ -1,143 +1,204 @@
-<!-- ================= HEADER ================= -->
+
+<!-- ================= HERO SECTION ================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090B,50:312E81,100:7C3AED&height=200&section=header&text=DINURI%20SENARA&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Engineering%20Undergraduate%20%7C%20Aspiring%20QA%20Engineer&descAlignY=60&descSize=15" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B13,50:312E81,100:06B6D4&height=220&section=header&text=Dinuri%20Senara&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Undergraduate&descAlignY=60&descSize=18" width="100%" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile!;Software+Engineering+Undergraduate;Aspiring+QA+Engineer;Learning+%7C+Building+%7C+Testing+%7C+Growing" alt="Typing SVG" />
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=A78BFA&center=true&vCenter=true&width=600&lines=Hello%2C+Welcome+to+my+GitHub!;Software+Engineering+Undergraduate;Passionate+about+Quality+Assurance;Learning+%26+Building+Every+Day;Dream+%E2%80%A2+Code+%E2%80%A2+Test+%E2%80%A2+Grow" alt="Typing SVG" />
+</a>
 
-<p>
-  <a href="https://github.com/dinuri-senara">
-    <img src="https://img.shields.io/badge/GitHub-Dinuri--Senara-181717?style=for-the-badge&logo=github" />
-  </a>
-  <a href="https://www.linkedin.com/in/dinuri-senara-de-zoysa/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
-  </a>
-</p>
+<br/>
+
+<a href="https://github.com/dinuri-senara">
+<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" />
+</a>
+<a href="https://www.linkedin.com/in/dinuri-senara-de-zoysa/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=dinuri-senara&label=PROFILE%20VIEWS&color=8B5CF6&style=for-the-badge" />
 
 </div>
 
 ---
 
+<!-- ================= ABOUT ME ================= -->
+
 ## 👩‍💻 About Me
 
 Hello! I'm **Dinuri Senara de Zoysa**, a Software Engineering undergraduate at **NSBM Green University, Sri Lanka**.
 
-I'm passionate about software quality, problem-solving, and developing practical software solutions. I'm particularly interested in **Quality Assurance (QA) and Software Testing**.
+I'm passionate about creating software solutions, exploring new technologies, and continuously improving my technical and problem-solving skills.
 
-- 🎓 Software Engineering Undergraduate at NSBM
-- 🧪 Aspiring QA Engineer
-- 🔍 Interested in Manual Testing and API Testing
-- 🧠 Enjoy problem-solving and learning new technologies
-- 💻 Interested in software development and quality improvement
-- 🌱 Continuously developing my technical skills
+- 🎓 Software Engineering Undergraduate
+- 💻 Interested in Software Development
+- 🧪 Passionate about QA & Software Testing
+- 🧠 Enjoy solving problems and learning new concepts
+- 🌱 Currently expanding my technical knowledge
+- 🚀 Building practical projects and gaining experience
+- 🎯 Aspiring Software Engineer / QA Engineer
 
-> "Great software is built with care and made reliable through testing."
+> "Great software isn't just built. It's tested, improved, and perfected."
 
 ---
+
+<!-- ================= TECH STACK ================= -->
 
 ## 🛠️ Tech Stack & Tools
 
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,cs,js,ts" />
+<img src="https://skillicons.dev/icons?i=java,cs,js,python&theme=dark" />
 </p>
 
 ### 🎨 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite&theme=dark" />
 </p>
 
-### ⚙️ Backend & Database
+### ⚙️ Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=dotnet,cs,mysql,mssql" />
+<img src="https://skillicons.dev/icons?i=spring,dotnet&theme=dark" />
 </p>
 
-### 🔧 Tools & Platforms
+### 🗄️ Database & Development Tools
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman" />
+<img src="https://skillicons.dev/icons?i=mysql,github,git,vscode,idea&theme=dark" />
 </p>
-
-**Currently familiar with:** Postman and Jira at a beginner level.
 
 ---
+
+<!-- ================= WHAT I FOCUS ON ================= -->
 
 ## 🎯 Areas of Interest
 
-| Quality Assurance 🧪 | Software Engineering 💻 |
-|---|---|
-| Software Testing | Object-Oriented Programming |
-| Manual Testing | Problem Solving |
-| Test Case Design | Web Development |
-| Bug Reporting | Database Management |
-| API Testing | Software Development |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🧪 Quality Assurance
+
+- Software Testing
+- Test Case Design
+- Bug Identification
+- Software Quality
+
+</td>
+<td width="50%" valign="top">
+
+### 💻 Software Engineering
+
+- Object-Oriented Programming
+- Problem Solving
+- Web Development
+- Database Management
+
+</td>
+</tr>
+</table>
 
 ---
 
-## 🚀 Featured Project
+<!-- ================= FEATURED PROJECTS ================= -->
 
-### 🌍 SAHAYA – Smart Humanitarian Aid & Assistance System
-
-A collaborative software engineering project designed to support humanitarian assistance, disaster response, and aid coordination.
-
-**Technologies:** React, TypeScript, C#, ASP.NET Core, SQL Server.
-
-**My contribution:**
-- Developed Coordinator Dashboard interface.
-- Worked on Incident Management pages.
-- Developed Request Detail page interface.
-- Contributed to the frontend development workflow.
-
----
-
-## 📚 Currently Learning
-
-- Software Testing Fundamentals
-- Manual Testing and Test Case Design
-- API Testing with Postman
-- Bug Reporting and Jira
-- SQL and Database Concepts
-- Programming and Problem Solving
-
----
-
-## 📊 GitHub Statistics
+## 🚀 Featured Projects
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=dinuri-senara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=A78BFA" />
+### 🌍 SAHAYA
+**Smart Humanitarian Aid & Assistance System**
 
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinuri-senara&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA" />
+<img src="https://img.shields.io/badge/Project-Group%20Project-8B5CF6?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Domain-Humanitarian%20Tech-06B6D4?style=for-the-badge" />
 
-<img src="https://streak-stats.demolab.com?user=dinuri-senara&theme=tokyonight&hide_border=true&background=0D1117" width="70%" />
+</div>
+
+A collaborative software engineering project designed to support humanitarian assistance, disaster response, and aid coordination.
+
+**Key Technologies**
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,ts,cs,dotnet,sqlserver&theme=dark" />
+</p>
+
+**Project Highlights**
+
+- 👥 Role-based user management
+- 📋 Incident and assistance request management
+- 🗺️ Coordination of humanitarian resources
+- 🤝 Volunteer and donor coordination
+- 🔐 Secure authentication and authorization
+
+<div align="center">
+
+<a href="https://github.com/dinuri-senara/SAHAYA-Group-Project">
+<img src="https://img.shields.io/badge/View%20Project-GitHub-181717?style=for-the-badge&logo=github" />
+</a>
 
 </div>
 
 ---
 
-## 🤝 Let's Connect
+### 💡 More Projects Coming Soon
 
-I'm always happy to connect with developers, QA professionals, recruiters, and fellow students.
+I'm continuously developing my skills through practical projects, experimentation, and collaborative development.
 
-<p align="center">
-  <a href="https://github.com/dinuri-senara">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/dinuri-senara-de-zoysa/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-</p>
+<!-- ================= GITHUB ACHIEVEMENTS ================= -->
+
+## 🏆 GitHub Achievements
 
 <div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=dinuri-senara&theme=discord&no-frame=true&no-bg=true&margin-w=10&column=4" width="100%" />
+
+</div>
+
+<!-- ================= GITHUB STATS ================= -->
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=dinuri-senara&show_icons=true&theme=tokyonight&hide_border=true&bg_color=080B13&title_color=A78BFA&icon_color=06B6D4&text_color=FFFFFF" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dinuri-senara&layout=compact&theme=tokyonight&hide_border=true&bg_color=080B13&title_color=A78BFA&text_color=FFFFFF" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=dinuri-senara&theme=tokyonight&hide_border=true&background=080B13&ring=A78BFA&fire=06B6D4&currStreakLabel=A78BFA" width="75%" />
+
+</div>
+
+---
+
+<!-- ================= CONNECT ================= -->
+
+## 🤝 Let's Connect!
+
+I'm always interested in connecting with fellow developers, learning from others, and exploring new opportunities.
+
+<div align="center">
+
+<a href="https://github.com/dinuri-senara">
+<img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github" />
+</a>
+
+<a href="https://www.linkedin.com/in/dinuri-senara-de-zoysa/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+
+<br/><br/>
 
 ### 💜 Thanks for visiting my profile!
 
 **Dream • Code • Test • Build • Grow**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:09090B&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080B13,50:312E81,100:06B6D4&height=120&section=footer" width="100%" />
 
 </div>
