@@ -105,11 +105,6 @@ I'm passionate about creating software solutions, exploring new technologies, an
 
 ---
 
-<!-- ================= PROJECTS ================= -->
-
-## 🚀 Featured Projects
-
-
 <!-- ================= FEATURED PROJECTS ================= -->
 
 ## 🚀 Featured Projects
